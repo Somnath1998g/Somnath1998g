@@ -65,12 +65,12 @@ AI/ML Engineer with **3.5 years of applied experience** (including 1 year of res
 
 ## 🌟 Featured Projects
 
-### 🤖 SurgiRAG: Agentic Hybrid RAG for Laparoscopic Surgery Logs
-LangGraph workflow (Router → Hybrid Retrieval → Python Analytics → Answer → Validator → Query Rewrite) for grounded QA over surgery event logs.
+### 🤖 Agentic Hybrid RAG Assistant for Clinical Event Logs
+LangGraph workflow (Router → Hybrid Retrieval → Python Analytics → Answer → Validator → Query Rewrite) for grounded QA over clinical event logs.
 - Hybrid retrieval with **FAISS + BM25 + RRF** and metadata filtering; Pydantic structured outputs for routing and validation
 - Deterministic Python analytics for durations, aggregations and comparisons
 - Evaluated with **RAGAS + LangSmith** (faithfulness, answer correctness, tool-call accuracy)
-- Repo: https://github.com/Somnath1998g/SurgiRAG-Agentic-Assistant
+- Repo: https://github.com/Somnath1998g/Agentic-Hybrid-RAG-Assistant
 
 ### ⚖️ LegalMind: Qwen3-8B QLoRA + Hybrid RAG for Legal Judgments
 End-to-end Legal NLP pipeline over **7,973 Indian & UK judgments** with leakage-safe splits.
@@ -90,7 +90,7 @@ End-to-end medical image segmentation with **PyTorch**, **ResNeXt50-U-Net**, Alb
 **PyTorch Geometric + GraphSAGE** over 100K+ users, 349K+ events and 1.5M+ interactions: **0.9585 Test ROC-AUC**.
 - Repo: https://github.com/Somnath1998g/Hetero-GNN-link-prediction
 
-**More projects:** [Legal Summarization with LLaMA-2 QLoRA](https://github.com/Somnath1998g/Legal-GenAI-RAG-Enhanced-Legal-Judgement-Summarization-using-LLaMA-2-QLoRA) • [Nutrition RAG Pipeline](https://github.com/Somnath1998g/nutrition-rag-pipeline) • [LangGraph Projects](https://github.com/Somnath1998g/LANGGRAPH_PROJECTS) • [Laparoscopic Surgery RAG Assistant](https://github.com/Somnath1998g/laparoscopic-surgery-rag-assistant)
+**More projects:** [Legal Summarization with LLaMA-2 QLoRA](https://github.com/Somnath1998g/Legal-GenAI-RAG-Enhanced-Legal-Judgement-Summarization-using-LLaMA-2-QLoRA) • [Nutrition RAG Pipeline](https://github.com/Somnath1998g/nutrition-rag-pipeline) • [LangGraph Projects](https://github.com/Somnath1998g/LANGGRAPH_PROJECTS) • [Clinical Log RAG Assistant](https://github.com/Somnath1998g/clinical-log-rag-assistant)
 
 ---
 
