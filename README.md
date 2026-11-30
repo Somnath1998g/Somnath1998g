@@ -22,9 +22,9 @@
 AI/ML Engineer with **3.5 years of applied experience** (including 1 year of research and industry internships), building end-to-end **Generative AI, Agentic RAG, Computer Vision and Medical Imaging** systems for healthcare and surgical robotics.
 
 - 🤖 Built a **LangGraph agentic RAG assistant** with hybrid retrieval (FAISS + BM25 + RRF) and grounded-response validation: **task success 78% → 90%**, **hallucinations 8% → 3%**
-- 🩺 Led a **real-time surgical segmentation** pipeline (**94.4% Dice**) deployed on **NVIDIA Jetson with TensorRT at 25 FPS**
-- 🫀 Built **3D coronary artery reconstruction** from biplane angiography (**85% Surface Dice**)
-- 🖼️ Compared **SRGAN, VAE and Diffusion** models for CT/MRI super-resolution (**0.95 SSIM**)
+- 🩺 Led a **real-time medical video segmentation** pipeline (**94.4% Dice**) deployed on **NVIDIA Jetson with TensorRT at 25 FPS**
+- 🫀 Built **3D anatomical reconstruction** from multi-view medical images (**85% Surface Dice**)
+- 🖼️ Compared **SRGAN, VAE and Diffusion** models for medical image super-resolution (**0.95 SSIM**)
 - ⚖️ Fine-tuned **Qwen3-8B with QLoRA** for legal summarization (**+33% ROUGE-2**)
 
 **Highlights:**
@@ -96,10 +96,10 @@ End-to-end medical image segmentation with **PyTorch**, **ResNeXt50-U-Net**, Alb
 
 ## 💼 Experience
 **AI Software Engineer @ Meril (Merai Newage)** · Jun 2024 – Present
-- **Agentic Laparoscopic Surgery Intelligence Assistant:** LangGraph agentic RAG with Router, Retriever, Analytics, Validator and Query-Rewriter nodes; Recall@5 88% → 95%, task success 78% → 90%, hallucinations 8% → 3%, latency 8.2 s → 5.4 s
-- **Real-Time Gallbladder Segmentation:** U-Net + EfficientNet-B0 (94.38% Dice, 89.38% IoU); ONNX → TensorRT FP16 on NVIDIA Jetson at ~25 FPS, 46% smaller model
-- **3D Coronary Artery Reconstruction for FFR:** biplane DICOM angiography, C-arm calibration, two-view triangulation and VTK meshing (85% Surface Dice, 95% vessel-length match)
-- **CT/MRI Super-Resolution:** SRGAN vs VAE vs DDPM (30–33 dB PSNR, 0.95 SSIM)
+- **Agentic RAG Assistant for Clinical Data Analytics:** LangGraph agentic RAG with Router, Retriever, Analytics, Validator and Query-Rewriter nodes; Recall@5 88% → 95%, task success 78% → 90%, hallucinations 8% → 3%, latency 8.2 s → 5.4 s
+- **Real-Time Medical Video Segmentation on Edge Devices:** U-Net + EfficientNet-B0 (94.38% Dice, 89.38% IoU); ONNX → TensorRT FP16 on NVIDIA Jetson at ~25 FPS, 46% smaller model
+- **3D Anatomical Reconstruction from Multi-View Medical Images:** camera calibration, two-view triangulation, reprojection-error optimization and VTK meshing (85% Surface Dice)
+- **Medical Image Super-Resolution:** SRGAN vs VAE vs DDPM (30–33 dB PSNR, 0.95 SSIM)
 
 **ML Intern @ Pinaca Technology** · Jul 2023 – Mar 2024: relation extraction from text using GNNs + LLMs  
 **ML Intern @ IIT Bhilai** · May 2023 – Jul 2023: heterogeneous GNN event recommendation (0.9585 ROC-AUC)
